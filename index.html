@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level Up Celebration 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="canvas-3d"></div>
+
+    <div id="loader" class="overlay">
+        <div class="terminal-container">
+            <div id="typewriter" class="terminal-text"></div>
+            <div class="load-bar"><div id="progress"></div></div>
+        </div>
+    </div>
+
+    <main id="main-stage" class="hidden">
+        <canvas id="confetti-canvas"></canvas>
+        <div class="card-container">
+            <div class="birthday-card" id="card">
+                <div class="card-side front">
+                    <div class="badge">2026</div>
+                    <h1>Happy Birthday!</h1>
+                    <p class="hint">CLICK TO ACCESS</p>
+                </div>
+                <div class="card-side back">
+                    <h2>Wishing for your best Happy Birthday!</h2>
+                    <p>Wishing you infinite loops of happiness and zero bugs in your new year of life.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
